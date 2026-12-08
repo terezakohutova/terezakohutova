@@ -1,9 +1,8 @@
 <img src="brand/banner.png" alt="Tereza Kohutová. Marketing with AI agents I build myself: how they work, what they find, what I measure." width="100%">
 
-I'm the only marketer for e-commerce and fintech brands in Czechia, Slovakia,
-Poland and Germany. Most of the routine work, such as audits, translations and
-checks, runs through Claude Code agents I wrote. I decide what goes out: none of
-the agents can post, pay or launch anything.
+Marketer in Prague. E-commerce and fintech, CZ/SK/PL/DE. The boring parts of my
+job (audits, translations, checks) run on Claude Code agents I wrote myself. They
+prepare, I press the button. 💜
 
 <a href="https://www.linkedin.com/in/terezakohutova/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fterezakohutova-D4F285?style=for-the-badge&labelColor=31006F" alt="LinkedIn: in/terezakohutova" /></a>
 
