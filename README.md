@@ -4,6 +4,8 @@ Marketer in Prague. E-commerce and fintech, CZ/SK/PL/DE. The boring parts of my
 job (audits, translations, checks) run on Claude Code agents I wrote myself. They
 prepare, I press the button. 💜
 
+I write about it on Substack. Latest: [I built a desktop cat that makes me get up once an hour](https://terezakohutova.substack.com/p/i-built-a-desktop-cat-that-makes).
+
 <a href="https://www.linkedin.com/in/terezakohutova/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fterezakohutova-D4F285?style=for-the-badge&labelColor=31006F" alt="LinkedIn: in/terezakohutova" /></a>
 
 <img src="brand/section-pinned.png" alt="Start here" width="100%">
